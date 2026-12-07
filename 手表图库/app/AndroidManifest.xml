@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.watch.gallery"
+    android:versionCode="2"
+    android:versionName="1.1">
+
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="25"/>
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+
+    <application android:label="图库">
+        <activity
+            android:name=".GalleryActivity"
+            android:exported="true"
+            android:screenOrientation="nosensor"
+            android:label="图库">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ViewActivity"
+            android:exported="false"
+            android:screenOrientation="nosensor"
+            android:label="查看"/>
+    </application>
+</manifest>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="row_app" type="id"/>
+    <item name="row_time" type="id"/>
+    <item name="row_title" type="id"/>
+    <item name="row_text" type="id"/>
+</resources>

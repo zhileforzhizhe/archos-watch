@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 去掉手电筒后剩 4 个磁贴（wifi/bt/dnd/battery），2 列 × 2 行整屏网格。
+     原 3 列时第二行只有 1 个磁贴、右侧空两格。 -->
+<resources>
+    <integer name="quick_settings_num_columns">2</integer>
+</resources>

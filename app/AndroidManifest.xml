@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.watch.deepseek"
+    android:versionCode="28"
+    android:versionName="1.9.3">
+
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="25"/>
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+
+    <application
+        android:label="DeepSeek"
+        android:icon="@drawable/ic"
+        android:theme="@style/AppTheme"
+        android:allowBackup="true">
+
+        <activity android:name=".ChatActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="nosensor"
+            android:windowSoftInputMode="stateAlwaysHidden|adjustResize"
+            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".CameraActivity"
+            android:screenOrientation="nosensor"
+            android:configChanges="orientation|keyboardHidden|screenSize"/>
+
+        <activity android:name=".SettingsActivity"
+            android:exported="true"
+            android:screenOrientation="nosensor"
+            android:windowSoftInputMode="stateHidden|adjustResize"/>
+
+        <activity android:name=".LoginActivity"
+            android:exported="true"
+            android:screenOrientation="nosensor"
+            android:configChanges="orientation|keyboardHidden|screenSize"/>
+
+        <service android:name=".QuickButtonService" android:exported="true"/>
+
+        <receiver android:name=".BootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

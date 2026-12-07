@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 手表 240x240 方屏适配（密度 150，即 1dp = 0.9375px）
+     原值 → 覆盖值（px 换算）：
+       status_bar_header_height  104dp(98px)  → 64dp(60px)   压头部，通知区多 38px
+       qs_tile_height             88dp(83px)  → 56dp(52.5px) 磁贴变矮
+       qs_tile_margin             16dp(15px)  → 4dp(3.75px)  行距收紧
+       qs_tile_margin_top         16dp(15px)  → 4dp(3.75px)
+     效果：磁贴区 y=126 起，两行 129.75~238.5px 全部进屏（原先第二行 y=239 起在屏外）。 -->
+<resources>
+    <dimen name="status_bar_header_height">64dp</dimen>
+    <dimen name="qs_tile_height">56dp</dimen>
+    <dimen name="qs_tile_margin">4dp</dimen>
+    <dimen name="qs_tile_margin_top">4dp</dimen>
+</resources>

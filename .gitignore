@@ -1,0 +1,12 @@
+# 构建中间产物
+*/out/
+**/bin/
+**/obj/
+*.class
+*.dex
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.swp
+*~
