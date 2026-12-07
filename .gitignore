@@ -5,6 +5,17 @@
 *.class
 *.dex
 
+# 二进制产物：统一放 GitHub Releases，不入库
+*.apk
+
+# 遗留/一次性文件（本地保留，不入库）
+relay/
+start_tunnel.sh
+手表恢复后待执行.sh
+tools/host_relay.py
+tools/test_relay_local.py
+tools/mock_server.py
+
 # 系统/编辑器
 .DS_Store
 Thumbs.db

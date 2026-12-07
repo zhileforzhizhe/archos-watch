@@ -3,11 +3,16 @@
 240×240 方屏安卓手表（Archos teemo M2 / MTK / CM14.1 / Android 7.1.1 / 444MB / Magisk root）
 的深度"真手表化"改造：自制全套系统应用 + AI 助手。
 
+## 下载
+
+所有 APK 产物**不在仓库里**，统一在 [**Releases**](../../releases) 页下载：
+DeepSeek 手表版、小智 AI、桌面、相机、通知、时钟、控制中心、悬浮键、图库，装哪个下哪个。
+
 ## 仓库总览
 
-| 目录 | 内容 | 产物 |
+| 目录 | 内容 | 产物（见 Releases） |
 |---|---|---|
-| `app/` + 根目录 | **DeepSeek 手表版**（本 README 主体）：chat.deepseek.com 私有协议移植，流式聊天+拍照识别+语音输入+侧键连击 | 见 `build.sh` |
+| `app/` + 根目录 | **DeepSeek 手表版**（本 README 主体）：chat.deepseek.com 私有协议移植，流式聊天+拍照识别+语音输入+侧键连击 | `WatchDeepSeek.apk` |
 | `小智/` | **手表小智 AI**：xiaozhi.me 官方服务器语音助手。呼噜守卫（YAMNet 本地检测→云端语音叫醒）、十级敏感度、定时提醒、蜂鸣/震动/语音三种提醒全可调、**葫芦守卫**（屏幕中央 5 连点进离线呼噜守卫，断网可用，只蜂鸣+震动） | `WatchXiaoZhi.apk` |
 | `手表桌面/` | 自制桌面（v37）：应用列表、文件夹、排序 | `La2col.apk` |
 | `手表相机/` | 相机 | `WearCam.apk` |
@@ -17,7 +22,7 @@
 | `手表控制中心原生/` | SystemUI overlay 版控制中心 | `SystemUIWatchOverlay.apk` |
 | `手表悬浮键/` | 悬浮快捷键 | `AssistBar.apk` |
 | `手表图库/` | 图库 | `WatchGallery.apk` |
-| `relay/`、`tools/`、`start_tunnel.sh` | DeepSeek 历史遗留（wrelay 隧道），已弃用仅存档 | — |
+| `tools/` | 开发小工具（图标生成、adb 辅助） | — |
 | `通宵体检报告-2026-11-10.md` | 系统通宵稳定性测试报告 | — |
 
 ## 构建
@@ -57,8 +62,8 @@ chat.deepseek.com/api/v0
 ```
 
 > **历史**：v1.3~v1.4 曾有「自定义接口模式」（wrelay 隧道 + OpenAI 兼容上游），
-> v1.5.0 起整体移除，`relay/`、`tools/host_relay.py`、`start_tunnel.sh`
-> 仅作遗留存档，构建与运行均不再使用。
+> v1.5.0 起整体移除（相关遗留文件已从仓库清理，历史可查早期提交），
+> 构建与运行均不再使用。
 
 ### 如何拿 userToken
 
